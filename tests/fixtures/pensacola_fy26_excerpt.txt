@@ -1,0 +1,324 @@
+                                                              SPECIAL         DEBT        CAPITAL                    INTERNAL
+                                               GENERAL       REVENUE         SERVICE     PROJECTS     ENTERPRISE      SERVICE
+                                                FUND          FUNDS          FUNDS        FUNDS         FUNDS          FUNDS          TOTAL
+ SOURCES OF FUNDS:
+ Estimated Revenues
+   Taxes:
+      Ad Valorem Taxes - City              $   28,215,900                                                                           28,215,900
+      Sales & Use Taxes                         6,990,800     1,370,000                   9,815,900                                 18,176,700
+      Public Service Taxes                      9,902,600                                                                            9,902,600
+      Communication Services Taxes              3,300,000                                                                            3,300,000
+      Local Business Tax                          950,000                                                                              950,000
+   Fees:
+      Franchise Fees                            9,309,300     1,393,900                                                             10,703,200
+      Stormwater Utility Fees                                 5,180,200                                                              5,180,200
+   Licenses & Permits                             150,200     2,887,300                                                              3,037,500
+   Intergovernmental Revenue                    3,247,100    40,922,700                                 9,850,000                   54,019,800
+   Charges for Services                         2,036,400     4,989,600                               118,463,500                  125,489,500
+   Fines & Forfeitures                            583,600       205,000                                                                788,600
+   Interest Income                              2,233,800       110,000                                 1,100,000                    3,443,800
+   Miscellaneous Revenue                          796,000        18,500                                   654,700                    1,469,200
+       Total Revenues                          67,715,700    57,077,200              0    9,815,900   130,068,200             0    264,677,000
+ Other Financing Sources                       11,283,400     6,115,200      5,887,600    2,735,000             0    32,778,300     58,799,500
+ TOTAL FINANCIAL SOURCES                   $   78,999,100    63,192,400      5,887,600   12,550,900   130,068,200    32,778,300    323,476,500
+ USE OF FUNDS:
+ Expenditures/Expenses
+   General Govt Services                   $   10,971,300    14,452,000                                                             25,423,300
+   Public Safety                               46,860,500     2,599,700                   1,141,000                                 50,601,200
+   Physical Environment                                       6,426,300                   2,603,100    60,600,300                   69,629,700
+   Transportation                               3,425,300     1,838,700                   1,095,000    55,116,000                   61,475,000
+   Economic Environment                         6,508,900    31,312,300                                                             37,821,200
+   Human Services                                  10,000                                                                               10,000
+   Culture & Recreation                        10,191,800     3,558,100                     374,200                                 14,124,100
+   Debt Service                                               1,315,000      5,887,600    7,205,700     4,912,000                   19,320,300
+     Total Expenditures/Expenses               77,967,800    61,502,100      5,887,600   12,419,000   120,628,300             0    278,404,800
+ Other Financing Uses                           2,835,000     4,211,800              0      131,900    14,592,900    33,097,200     54,868,800
+ TOTAL FINANCIAL USES                      $   80,802,800    65,713,900      5,887,600   12,550,900   135,221,200    33,097,200    333,273,600
+ Net Increase (Decrease) In Fund Balance   $   (1,803,700)   (2,521,500)             0            0    (5,153,000)     (318,900)    (9,797,100)
+ Beginning Appropriated Fund Balance            1,803,700     2,521,500              0            0     5,153,000       318,900      9,797,100
+ Beginnning Unappropriated Fund Balance        28,547,734    23,256,291      5,726,989   24,902,153   402,802,256     8,379,152    493,614,575
+ Total Beginning Fund Balance                  30,351,434    25,777,791      5,726,989   24,902,153   407,955,256     8,698,052    503,411,675
+ Total Ending Fund Balance                 $   28,547,734    23,256,291      5,726,989   24,902,153   402,802,256     8,379,152    493,614,575
+
+
+
+FY 2026 Approved Budget                                                 25                                                  BUDGET SUMMARY
+                        SUMMARY OF REVENUES & EXPENDITURES BY FUNCTION (Continued)
+                                                          ACTUAL        ACTUAL        BEG BUDGET      APPROVED
+                                                          FY 2023       FY 2024         FY 2025        FY 2026
+            SOURCES OF FUNDS:
+            REVENUES:
+            Taxes:
+               Ad Valorem Taxes - City                $    21,873,778    24,464,687     26,580,000     28,215,900
+               Sales & Use Taxes                           20,163,254    21,594,820     18,176,700     18,176,700
+               Public Service Taxes                         9,765,527     9,669,464      9,808,800      9,902,600
+               Communication Services Taxes                 2,934,967     3,258,330      2,999,500      3,300,000
+               Local Business Tax                             955,357       964,440        945,000        950,000
+            Fees:
+               Franchise Fees                              11,665,390    10,961,640     11,683,500     10,703,200
+               Stormwater Utility Fees                      2,958,342     3,105,277      5,180,200      5,180,200
+            Licenses & Permits                              2,775,305     2,399,731      2,859,100      3,037,500
+            Intergovernmental Revenue                      66,420,044    47,368,470     50,458,000     54,019,800
+            Charges for Services                          115,551,223   114,041,974    116,457,200    125,489,500
+            Fines & Forfeitures                               116,609       339,608        631,100        788,600
+            Interest Income                                 5,995,212    10,186,623      3,485,200      3,443,800
+            Miscellaneous Revenue                           2,124,649     3,003,118      1,447,900      1,469,200
+                Total Revenues                            263,299,657   251,358,182    250,712,200    264,677,000
+            Other Financing Sources                        51,020,893    61,091,124     51,676,100     58,799,500
+            TOTAL FINANCIAL SOURCES                   $   314,320,550   312,449,306    302,388,300    323,476,500
+            USE OF FUNDS:
+            EXPENDITURES/EXPENSES:
+            General Govt Services                     $    26,189,811    26,977,580     24,598,400     25,423,300
+            Public Safety                                  42,805,743    45,900,395     47,428,100     50,601,200
+            Physical Environment                           65,964,548    56,984,236     71,097,000     69,629,700
+            Transportation                                 51,244,050    51,200,802     56,000,825     61,475,000
+            Economic Environment                           24,913,819    28,229,942     33,050,500     37,821,200
+            Human Services                                        -             -           10,000         10,000
+            Culture & Recreation                           18,638,489    14,163,655     14,347,000     14,124,100
+            Debt Service                                   13,850,970    13,854,899     18,722,675     19,320,300
+              Total Expenditures/Expenses                 243,607,430   237,311,509    265,254,500    278,404,800
+            Other Financing Uses                           43,705,226    49,920,278     46,145,300     54,868,800
+            TOTAL FINANCIAL USES                      $   287,312,656   287,231,787    311,399,800    333,273,600
+            Net Increase (Decrease) In Fund Balance   $    27,007,894    25,217,519     (9,011,500)    (9,797,100)
+            Beginning Appropriated Fund Balance            96,023,771    86,279,551      9,011,500      9,797,100
+            Beginnning Unappropriated Fund Balance        364,173,991   400,926,105    503,411,675    493,614,575
+            Total Beginning Fund Balance                  460,197,762   487,205,656    512,423,175    503,411,675
+            Total Ending Fund Balance                 $   487,205,656   512,423,175    503,411,675    493,614,575
+
+
+
+FY 2026 Approved Budget                                      27                                           BUDGET SUMMARY
+        FISCAL YEAR 2026 USES OF FUNDS
+                  ALL FUNDS
+
+                                                                     Public Safety
+                                                                       18.18%                        Physical
+USES OF FUNDS                                                                                      Environment
+                                                                                                      25.00%
+Expenditures/Expenses
+ General Government Services      $ 25,423,300
+ Public Safety                    $ 50,601,200
+ Physical Environment             $ 69,629,700    General Government
+ Transportation                   $ 61,475,000         Services
+                                                         9.13%
+ Economic Environment             $ 37,821,200
+ Human Services                   $      10,000
+ Culture & Recreation             $ 14,124,100
+                                                      Debt Service
+ Debt Service                     $ 19,320,300           6.94%
+Sub-Total Expenditures/Expenses   $ 278,404,800
+ Other Financing Uses                54,868,800
+TOTAL FINANCIAL USES              $ 333,273,600      Culture & Recreation
+                                                             5.07%                                        Transportation
+                                                                                                              22.08%
+
+                                                               Human Services
+                                                                   0.01%
+                                                                                      Economic
+                                                                                     Environment
+                                                                                       13.59%
+
+
+
+
+FY 2026 Approved Budget                                          29                                BUDGET SUMMARY
+                                                          CITY OF PENSACOLA
+                                                            GENERAL FUND
+                                                       APPROVED EXPENDITURES
+                                                FISCAL YEAR ENDING SEPTEMBER 30, 2026
+                                             with comparative amounts for 2023 through 2025
+
+                                                    ACTUAL            ACTUAL       BEGIN BGT     APPROVED      PROJECTED      PROJECTED
+                                                    FY 2023           FY 2024       FY 2025       FY 2026        FY 2027        FY 2028
+      CITY COUNCIL
+        Personnel Services                            923,268           926,204     1,207,800     1,292,200     1,321,300      1,351,700
+        Operating Expenses                            597,917           419,727       591,100       607,700       621,400        635,400
+           Sub-Total                                1,521,185         1,345,931     1,798,900     1,899,900     1,942,700      1,987,100
+        Allocated Overhead/(Cost Recovery)           (555,300)         (684,500)     (684,500)     (752,900)     (752,900)      (752,900)
+      SUB-TOTAL                                       965,885          661,431      1,114,400     1,147,000     1,189,800      1,234,200
+      MAYOR
+       Personnel Services                           1,402,073         1,528,386     1,648,200     1,762,800      1,802,500      1,844,000
+       Operating Expenses                             513,693           690,788       561,000       657,000        671,800        686,900
+          Sub-Total                                 1,915,766         2,219,174     2,209,200     2,419,800      2,474,300      2,530,900
+       Allocated Overhead/(Cost Recovery)            (989,500)         (958,200)     (958,200)   (1,054,000)    (1,054,000)    (1,054,000)
+      SUB-TOTAL                                       926,266         1,260,974     1,251,000     1,365,800     1,420,300      1,476,900
+
+      ECONOMIC DEVELOPMENT
+        Personnel Services                            349,610           334,182       423,500       266,800       272,800        279,100
+        Operating Expenses                            111,734            54,943       126,100       126,200       129,000        131,900
+           Sub-Total                                  461,344           389,125       549,600       393,000       401,800        411,000
+        Grants & Aids                                   5,000                 0             0             0             0              0
+           Sub-Total                                  466,344           389,125       549,600       393,000       401,800        411,000
+        Allocated Overhead/(Cost Recovery)            (68,300)         (111,200)     (111,200)     (122,300)     (122,300)      (122,300)
+      SUB-TOTAL                                       398,044          277,925       438,400       270,700        279,500        288,700
+
+      CITY CLERK
+        Personnel Services                            407,125           500,118       572,000       594,000       607,400        621,400
+        Operating Expenses                             61,238            52,382        83,600        85,700        87,600         89,600
+           Sub-Total                                  468,363           552,500       655,600       679,700       695,000        711,000
+        Allocated Overhead/(Cost Recovery)           (130,100)         (131,100)     (131,100)     (144,200)     (144,200)      (144,200)
+      SUB-TOTAL                                       338,263          421,400       524,500       535,500        550,800        566,800
+
+
+
+FY 2026 Approved Budget                                          62                                                             FUND BUDGET
+                                                                       CITY OF PENSACOLA
+                                                                         GENERAL FUND
+                                                                    APPROVED EXPENDITURES
+                                                             FISCAL YEAR ENDING SEPTEMBER 30, 2026
+                                                          with comparative amounts for 2023 through 2025
+
+                                                                      ACTUAL          ACTUAL       BEGIN BGT      APPROVED      PROJECTED      PROJECTED
+                                                                      FY 2023         FY 2024       FY 2025        FY 2026        FY 2027        FY 2028
+   LEGAL
+     Personnel Services                                                 836,758         802,133      1,078,100     1,151,800     1,177,700      1,204,800
+     Operating Expenses                                                 245,635         400,505        228,200       212,800       217,600        222,500
+        Sub-Total                                                     1,082,393       1,202,638      1,306,300     1,364,600     1,395,300      1,427,300
+     Allocated Overhead/(Cost Recovery)                                (291,100)       (270,400)      (270,400)     (297,500)     (297,500)      (297,500)
+   SUB-TOTAL                                                            791,293         932,238      1,035,900     1,067,100     1,097,800      1,129,800
+   HUMAN RESOURCES
+     Personnel Services                                               1,094,492       1,197,336      1,251,200     1,292,800     1,321,900      1,352,400
+     Operating Expenses                                                 298,536         267,794        277,200       274,400       280,600        286,900
+        Sub-Total                                                     1,393,028       1,465,130      1,528,400     1,567,200     1,602,500      1,639,300
+     Allocated Overhead/(Cost Recovery)                                (449,100)       (592,100)      (592,100)     (651,300)     (651,300)      (651,300)
+   SUB-TOTAL                                                            943,928         873,030        936,300      915,900        951,200        988,000
+   NON-DEPARTMENTAL FUNDING
+     External Interlocal/Governmental Agencies                          461,735         436,427        497,900       377,400       377,400        377,400
+     Saenger Theatre                                                    426,989         268,946        225,000       225,000       225,000        225,000
+     Saenger Theatre - MIS Allocation & Auto Liability                   46,986          63,950         60,400        62,600        62,600         62,600
+     Transfers Out - Community Redevelopment Agency Fund              3,381,226       3,814,172      4,365,900     4,738,000     4,922,300      5,216,500
+     Transfers Out - Eastside Tax Increment Financing Fund              148,282         184,136        220,200       249,000       256,400        294,900
+     Transfers Out - Westside Tax Increment Financing Fund              630,118         866,836        929,100     1,028,200     1,122,100      1,346,500
+     Residential Stormwater & Sanitation Assistance Program               1,916           1,774          5,000         5,000         5,000          5,000
+     Miscellaneous Other Outside Agencies                               140,000         192,292        155,000       150,000       155,000        155,000
+
+   SUB-TOTAL                                                          5,237,252       5,828,533      6,458,500     6,835,200     7,125,800      7,682,900
+   FINANCIAL SERVICES
+     Personnel Services                                               2,121,058       2,200,753      2,438,500     2,585,200      2,643,400      2,704,300
+     Operating Expenses                                                 351,176         369,135        418,800       494,000        505,100        516,500
+        Sub-Total                                                     2,472,234       2,569,888      2,857,300     3,079,200      3,148,500      3,220,800
+     Capital Outlay                                                      10,273               0              0             0              0              0
+     Allocated Overhead/(Cost Recovery)                              (1,339,000)     (1,516,400)    (1,516,400)   (1,668,500)    (1,668,500)    (1,668,500)
+   SUB-TOTAL                                                          1,143,507       1,053,488      1,340,900     1,410,700     1,480,000      1,552,300
+
+FY 2026 Approved Budget                                                    63                                                                  FUND BUDGET
+                                                       CITY OF PENSACOLA
+                                                         GENERAL FUND
+                                                    APPROVED EXPENDITURES
+                                             FISCAL YEAR ENDING SEPTEMBER 30, 2026
+                                          with comparative amounts for 2023 through 2025
+
+                                                      ACTUAL          ACTUAL       BEGIN BGT      APPROVED      PROJECTED     PROJECTED
+                                                      FY 2023         FY 2024       FY 2025        FY 2026        FY 2027       FY 2028
+
+DEVELOPMENT SERVICES- PLANNING SERVICES
+  Personnel Services                                    864,177       1,016,226      1,090,300     1,106,900     1,131,800     1,157,900
+  Operating Expenses                                    217,061         341,467        297,100       306,000       312,900       319,900
+SUB-TOTAL                                             1,081,238       1,357,693      1,387,400     1,412,900     1,444,700     1,477,800
+PARKS & RECREATION
+  Personnel Services                                  4,533,137       4,868,741      5,268,200     5,487,600     5,611,100     5,740,400
+  Operating Expenses                                  3,481,667       3,481,611      4,423,200     4,298,400     4,395,100     4,494,100
+     Sub-Total                                        8,014,804       8,350,352      9,691,400     9,786,000    10,006,200    10,234,500
+  Capital Outlay                                         15,900          26,329              0             0             0             0
+  Allocated Overhead/(Cost Recovery)                     (8,300)         (8,400)        (8,400)       (9,200)       (9,200)       (9,200)
+SUB-TOTAL                                             8,022,404       8,368,281      9,683,000     9,776,800     9,997,000    10,225,300
+FACILITIES
+  Personnel Services                                  1,007,381       1,089,015      1,541,800     1,516,200     1,550,300     1,586,000
+  Operating Expenses                                  1,005,330       1,171,469      1,447,800     1,673,100     1,710,700     1,749,200
+     Sub-Total                                        2,012,711       2,260,484      2,989,600     3,189,300     3,261,000     3,335,200
+  Capital Outlay                                              0         273,535              0             0             0             0
+  Allocated Overhead/(Cost Recovery)                   (309,700)       (316,900)      (316,900)     (348,600)     (348,600)     (348,600)
+SUB-TOTAL                                             1,703,011       2,217,119      2,672,700     2,840,700     2,912,400     2,986,600
+PUBLIC WORKS
+  Personnel Services                                  1,034,349       1,288,093      1,679,300     1,754,700     1,794,200     1,835,500
+  Operating Expenses                                  2,348,060       2,940,191      2,457,200     1,670,600     1,708,200     1,746,700
+    Sub-Total                                         3,382,409       4,228,284      4,136,500     3,425,300     3,502,400     3,582,200
+  Capital Outlay                                         46,150               0              0             0             0             0
+SUB-TOTAL                                             3,428,559       4,228,284      4,136,500     3,425,300     3,502,400     3,582,200
+
+
+
+
+FY 2026 Approved Budget                                      64                                                               FUND BUDGET
+                                                    CITY OF PENSACOLA
+                                                      GENERAL FUND
+                                                 APPROVED EXPENDITURES
+                                          FISCAL YEAR ENDING SEPTEMBER 30, 2026
+                                       with comparative amounts for 2023 through 2025
+
+                                                   ACTUAL          ACTUAL       BEGIN BGT     APPROVED     PROJECTED     PROJECTED
+                                                   FY 2023         FY 2024       FY 2025       FY 2026       FY 2027       FY 2028
+
+  FIRE
+     Personnel Services                            9,951,446      11,752,389     13,022,400   14,074,500   14,391,200    14,722,800
+     Operating Expenses                            1,978,563       1,795,166      2,027,300    1,895,700    1,938,400     1,982,100
+  SUB-TOTAL                                       11,930,009      13,547,555     15,049,700   15,970,200   16,329,600    16,704,900
+  POLICE
+    Personnel Services                            21,022,191      23,172,785     23,832,200   25,581,200   26,156,800    26,477,000
+    Operating Expenses                             4,740,503       5,024,763      5,035,700    5,309,100    5,428,600     5,550,900
+    Capital Outlay                                    24,632         214,565              0            0            0             0
+  SUB-TOTAL                                       25,787,326      28,412,113     28,867,900   30,890,300   31,585,400    32,027,900
+  TRANSFERS OUT
+    Municipal Golf Course Fund                       200,000         200,000        200,000      100,000      100,000       100,000
+    Stormwater Capital Projects Fund               2,735,000       2,735,000      2,735,000    2,735,000    2,735,000     2,735,000
+  SUB-TOTAL                                        2,935,000       2,935,000      2,935,000    2,835,000    2,835,000     2,835,000
+
+  TOTAL EXPENDITURES                          $   65,631,985      72,375,064     77,832,100   80,699,100   82,701,700    84,759,300
+
+
+
+
+FY 2026 Approved Budget                                 65                                                              FUND BUDGET
+                                                             CITY OF PENSACOLA
+                                                               PARKING FUND
+                                              APPROVED REVENUE BY SOURCE, TYPE AND DETAIL
+                                                   FISCAL YEAR ENDING SEPTEMBER 30, 2026
+                                               with comparative amounts for 2023 through 2025
+
+                                                    ACTUAL       ACTUAL       BEGIN BGT     APPROVED        PROJECTED     PROJECTED
+                                                    FY 2023      FY 2024       FY 2025       FY 2026          FY 2027       FY 2028
+        BEGINNING FUND BALANCE                   $   767,172      794,218              0             0                0             0
+        REVENUES:
+        PARKING SERVICES FEES
+          Parking Fines/Citations                    433,851       843,651       582,800          708,400      697,000       697,000
+          Parking Lot - North Palafox                 21,694        37,342        40,000           40,000       40,000        40,000
+          Parking Lot - Tarragona St (UWF)                 0         5,910             0                0            0             0
+          Parking Lot - Zone 94                        3,910         8,156             0            3,000        3,000         3,000
+          Parking Garage - Jefferson St              272,344       491,832       410,000          450,000      436,400       436,400
+          Parking Meters - Paystations               142,170       120,405       290,000          303,700      303,700       303,700
+          Parking Meters - On Street Platform        209,340       241,931       290,000          485,000      485,000       485,000
+          Parking On Street Dumpster Replacement       2,917         1,115         1,000            1,000        1,000         1,000
+          Parking - Airport Charges For Service          852         8,255        10,800           11,100       11,000        11,000
+          Boat Launch Fees                            16,271        32,480        24,000           23,000       23,000        23,000
+          Interest Income                             22,513        40,939             0                0            0             0
+          Miscellaneous                                1,134         1,119           100            1,000        1,000         1,000
+          Parking Use Agreements                           0             0             0            5,000        5,000         5,000
+          Fines- Scooter Ordinances                    1,402             0             0                0            0             0
+        SUB-TOTAL OPERATING REVENUES               1,128,398     1,833,135     1,648,700        2,031,200    2,006,100     2,006,100
+        TOTAL REVENUES AND FUND BALANCE         $ 1,895,570      2,627,353     1,648,700        2,031,200    2,006,100     2,006,100
+
+
+
+
+FY 2026 Approved Budget                                         76                                                               FUND BUDGET
+                                                             CITY OF PENSACOLA
+                                                               PARKING FUND
+                                                          APPROVED EXPENDITURES
+                                                   FISCAL YEAR ENDING SEPTEMBER 30, 2026
+                                               with comparative amounts for 2023 through 2025
+
+                                                    ACTUAL        ACTUAL       BEGIN BGT        APPROVED    PROJECTED    PROJECTED
+                                                    FY 2023       FY 2024       FY 2025          FY 2026      FY 2027      FY 2028
+        PARKING SERVICES
+          Personnel Services                    $    469,439       600,103       840,500          859,600     847,000      847,000
+          Operating Expenses                         472,840       724,775       575,700          866,100     871,200      871,200
+          Capital Outlay                              85,573       179,350        57,600          113,000     113,000      113,000
+          Allocated Overhead/(cost Recovery)          73,500       174,900       174,900          192,500     174,900      174,900
+        SUB-TOTAL                                   1,101,352    1,679,128      1,648,700       2,031,200    2,006,100    2,006,100
+
+        TOTAL EXPENDITURES                      $ 1,101,352      1,679,128      1,648,700       2,031,200    2,006,100    2,006,100
+
+
+
+
+FY 2026 Approved Budget                                          77                                                            FUND BUDGET

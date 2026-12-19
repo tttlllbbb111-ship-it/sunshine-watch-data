@@ -1,0 +1,9 @@
+jurisdiction,scope,name_from,name_to,from_fiscal_year,to_fiscal_year,evidence,owner_confirmed
+escambia,book_vs_opengov,County Administration,County Administrator,,,label wording only (book 'Adopted Budgetary Cost Summary' vs OpenGov department name),0
+escambia,book_vs_opengov,Human Resources/Risk Management,Human Resources,,,label wording only,0
+escambia,book_vs_opengov,Management & Budget Services,Management And Budget,,,label wording only,0
+escambia,book_vs_opengov,Court Administration/Judicial Services,Court Administration,,,label wording only,0
+escambia,book_vs_opengov,Sheriff's Office,Sheriff,,,label wording only (narrative heading 'Sheriff's Office - Fund 001' vs OpenGov 'Sheriff'),0
+escambia,book_dept,Public Health Department,Health Department,2025,2027,label wording only (FY2025 vs FY2027 books' cost summary),0
+escambia,book_dept,Tourist Development,Tourist Promotion,2025,2027,label wording only (FY2025 vs FY2027 books' cost summary),0
+escambia,book_dept,Bob Sikes Toll,Bob Sikes Toll Plaza,2025,2027,label wording only (FY2025 vs FY2027 books' cost summary),0

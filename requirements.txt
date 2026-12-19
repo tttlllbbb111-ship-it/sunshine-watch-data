@@ -1,0 +1,6 @@
+requests>=2.31
+# optional PDF fallback when poppler's `pdftotext` is not installed:
+pypdf>=4.0
+# tests only:
+pytest
+rapidocr-onnxruntime>=1.3   # optional: reads picture-only pages of the Pensacola FY2027 book

@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-01T06:16:16Z",
+ "jurisdictions": [
+  {
+   "id": "escambia",
+   "name": "Escambia County",
+   "kind": "county",
+   "counts": {
+    "members": 8,
+    "meetings": 69,
+    "votes": 3806,
+    "entries": 19077,
+    "figures": 4451
+   },
+   "vote_range": [
+    "2023-12-07",
+    "2026-10-15"
+   ],
+   "budget_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ]
+  },
+  {
+   "id": "pensacola",
+   "name": "City of Pensacola",
+   "kind": "city",
+   "counts": {
+    "members": 15,
+    "meetings": 259,
+    "votes": 2704,
+    "entries": 3473,
+    "figures": 9544
+   },
+   "vote_range": [
+    "2020-11-09",
+    "2026-11-24"
+   ],
+   "budget_years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027,
+    2028,
+    2029
+   ]
+  }
+ ]
+}

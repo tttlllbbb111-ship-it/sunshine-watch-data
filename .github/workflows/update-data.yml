@@ -1,0 +1,85 @@
+name: Update Sunshine Watch Data
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'  # Weekly: Mondays at 09:00 UTC (03:00 AM CT)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: sunshine-watch-data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install system and Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Restore cached tracker database and files
+        uses: actions/cache@v4
+        with:
+          path: data
+          key: civic-data-${{ github.run_id }}
+          restore-keys: |
+            civic-data-
+
+      - name: Run civic-tracker pipeline
+        run: |
+          python -m tracker init
+          python -m tracker scrape --all || echo "Warning: one or more scrape sources returned non-zero; continuing with available data"
+          python -m tracker extract
+          python -m tracker budget
+          python scripts/publish_snapshot.py --db data/civic.db --docs docs
+
+      - name: Validate published snapshot JSONs
+        run: |
+          python - <<'PY'
+          import json, os
+          idx = json.load(open("docs/index.json", encoding="utf-8"))
+          assert idx.get("schema") == 1, f"Bad schema: {idx.get('schema')}"
+          assert idx.get("generated_at"), "Missing generated_at"
+          jurs = idx.get("jurisdictions", [])
+          assert len(jurs) >= 2, f"Expected >=2 jurisdictions, got {len(jurs)}"
+          for j in jurs:
+              jid = j["id"]
+              c = j["counts"]
+              assert c["votes"] > 0, f"{jid} has 0 votes"
+              assert (c["entries"] + c["figures"]) > 0, f"{jid} has 0 budget rows"
+              for kind in ("votes", "budget"):
+                  p = f"docs/{jid}.{kind}.json"
+                  assert os.path.exists(p) and os.path.getsize(p) > 100, f"Missing or tiny {p}"
+                  json.load(open(p, encoding="utf-8"))
+          print("Snapshot validation PASSED:", {j["id"]: j["counts"] for j in jurs})
+          PY
+
+      - name: Commit and push updated snapshot to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet docs/; then
+            git add docs/index.json docs/*.votes.json docs/*.budget.json
+            git commit -m "chore: update weekly civic snapshot ($(date -u +%Y-%m-%d))"
+            git push origin main
+          else
+            echo "No snapshot changes to commit."
+          fi
