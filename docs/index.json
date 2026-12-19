@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T06:16:16Z",
+ "generated_at": "2026-12-19T06:49:05Z",
  "jurisdictions": [
   {
    "id": "escambia",
@@ -8,13 +8,13 @@
    "kind": "county",
    "counts": {
     "members": 8,
-    "meetings": 69,
-    "votes": 3806,
+    "meetings": 68,
+    "votes": 3667,
     "entries": 19077,
     "figures": 4451
    },
    "vote_range": [
-    "2023-12-07",
+    "2024-01-09",
     "2026-10-15"
    ],
    "budget_years": [
@@ -36,13 +36,13 @@
    "counts": {
     "members": 15,
     "meetings": 259,
-    "votes": 2704,
+    "votes": 2705,
     "entries": 3473,
-    "figures": 9544
+    "figures": 4439
    },
    "vote_range": [
     "2020-11-09",
-    "2026-11-24"
+    "2026-12-10"
    ],
    "budget_years": [
     2021,
